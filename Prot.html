@@ -3,9 +3,93 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio TM19</title>
+    <title>Portfólio | Dev</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    
+
+    <header>
+        <nav>
+            <div class="logo">&lt;DevPortfolio /&gt;</div>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Olá, eu sou o <span class="highlight">Matheus Benedito</span></h1>
+            <p>Desenvolvedor apaixonado por criar soluções.</p>
+            <a href="#projetos" class="btn">Ver meu trabalho</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="container">
+        <h2>Minha História</h2>
+        <div class="about-text">
+            <p>
+                Comecei minha jornada na programação recentemente, fascinado pela lógica e pela capacidade de criar coisas do zero. 
+                Sempre fui curioso sobre como a tecnologia molda o mundo. Atualmente, estou focado em aprimorar minhas habilidades 
+                de desenvolvimento, criando projetos práticos que resolvem problemas reais, tendo meu proncipal sonho de me tornar um 
+                desenvolvedor de Inteligência Artificial e fundar minha propria empresa de tecnologia.
+
+            </p>
+        </div>
+    </section>
+
+    <section id="projetos" class="container">
+        <h2>Meus Projetos</h2>
+        
+        <div class="project-card">
+            <div class="project-info">
+                <h3>BarberShop System</h3>
+                <p>Um sistema de gerenciamento para barbearias. O objetivo é facilitar o agendamento e o controle de serviços.</p>
+                
+                <div class="tech-stack">
+                    <span>Python</span>
+                    <span>Lógica</span>
+                    <span>Backend</span>
+                </div>
+
+                <div class="actions">
+                    <a href="#" class="btn-primary" target="_blank">▶ Testar Projeto</a>
+                    <a href="https://github.com/SEU-USUARIO/barbershop" class="btn-secondary" target="_blank">Ver Repositório</a>
+                </div>
+            </div>
+
+            <div class="code-window">
+                <div class="window-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="filename">main.py</span>
+                </div>
+                <pre><code>
+def agendar_corte(cliente, horario):
+    if horario in agenda_livre:
+        agenda[horario] = cliente
+        print(f"Agendado para {cliente}")
+    else:
+        print("Horário ocupado!")
+
+# Exemplo de uso do sistema
+agendar_corte("Carlos", "14:00")
+                </code></pre>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato">
+        <p>Desenvolvido por <strong>Matheus B</strong></p>
+        <div class="social-links">
+            <a href="https://github.com/TM19TM" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/matheus-benedito-tm19/" target="_blank">LinkedIn</a>
+        </div>
+    </footer>
+
 </body>
 </html>
